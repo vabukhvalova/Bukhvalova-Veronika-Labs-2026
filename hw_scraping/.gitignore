@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+dataset.csv
+plots/
+hw_scraping/.venv/
+hw_scraping/__pycache__/
